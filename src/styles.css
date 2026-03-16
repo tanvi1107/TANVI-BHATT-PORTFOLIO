@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens via CSS variables (true dark) */
+:root {
+  --color-bg: 11 15 20;       /* #0B0F14 */
+  --color-card: 15 23 42;     /* #0F172A slate-900-ish */
+  --color-fg: 226 232 240;    /* slate-200 */
+  --color-muted: 148 163 184; /* slate-400 */
+  --color-primary: 99 102 241; /* indigo-500 */
+  --color-accent: 16 185 129;  /* emerald-500 */
+  --radius: 1rem;
+  --shadow-soft: 0 10px 30px -10px rgba(0,0,0,.4);
+}
+
+* { outline-offset: 2px; }
+:focus-visible {
+  outline: 2px solid rgb(var(--color-primary) / 1);
+  outline-offset: 2px;
+}
+
+html, body, #root { height: 100%; }
+
+/* Glass card */
+.glass {
+  background: linear-gradient(to bottom right, rgba(255,255,255,.04), rgba(255,255,255,.02));
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,.06);
+}
+
+/* 3D tilt helpers */
+.tilt {
+  transform-style: preserve-3d;
+  transform: perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0)) translateZ(0);
+  transition: transform .2s ease-out;
+}
+.tilt * { transform: translateZ(var(--tz, 0)); }
+
+.progress-bar {
+  @apply relative h-2 w-full rounded-full bg-slate-800 overflow-hidden;
+}
+.progress-bar > span {
+  @apply absolute left-0 top-0 h-2 rounded-full bg-teal-400;
+}
+
+/* Scrollbar for desktops */
+@media (hover: hover) {
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 999px; }
+}
