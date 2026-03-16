@@ -4,8 +4,9 @@ A modern, responsive personal portfolio website built with React, TypeScript, Ta
 
 ## 🔗 Live Demo
 
-[https://hcd-homepage-git-main-tanvi-bhatts-projects.vercel.app/](https://hcd-homepage-git-main-tanvi-bhatts-projects.vercel.app/)
+## 🔗 Live Demo
 
+[https://tanvi-bhatt-potfolio.vercel.app/](https://tanvi-bhatt-potfolio.vercel.app/)
 ---
 
 ## 🛠️ Tech Stack
