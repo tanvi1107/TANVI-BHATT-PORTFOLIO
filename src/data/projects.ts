@@ -10,19 +10,20 @@ export type Project = {
 export const PROJECTS: Project[] = [
   {
     id: 'p1',
-    title: 'DevDeck – Developer Dashboard',
-    image: 'https://images.unsplash.com/photo-1526378722400-0062c1c1bb0b?q=80&w=1200&auto=format&fit=crop',
-    description: 'Modular dashboard for GitHub issues, CI status, and deployments.',
+    title: 'HCD homepage Dashboard',
+    description: 'A modern dashboard for managing and visualizing HCD homepage content.',
+    image: 'Screenshot 2026-03-19 184728.png',
     tech: ['React', 'Tailwind', 'Framer Motion', 'Vite'],
-    links: { live: 'https://example.com/devdeck', github: 'https://github.com/you/devdeck' }
+    links: { live: 'https://hcd-homepage.vercel.app/', github: 'https://github.com/tanvi1107/HCD_Homepage' }
   },
   {
     id: 'p2',
-    title: 'ShopSwift – Headless Storefront',
-    image: 'https://images.unsplash.com/photo-1519337265831-281ec6cc8514?q=80&w=1200&auto=format&fit=crop',
-    description: 'Blazing-fast e‑commerce frontend using cart & checkout APIs.',
+    title: 'personal portfolio',
+    description: 'My personal portfolio website built with React and Tailwind CSS, showcasing my projects and skills.',
+    image: 'Screenshot 2026-03-19 185438.png',
     tech: ['React', 'Zustand', 'Stripe', 'Tailwind'],
-    links: { live: 'https://example.com/shopswift', github: 'https://github.com/you/shopswift' }
+    links: { live: 'https://tanvi-bhatt-portfolio.vercel.app/', github: 'https://github.com/tanvi1107/TANVI-BHATT-PORTFOLIO' }
   }
+  
 ]
 //
